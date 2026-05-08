@@ -1,0 +1,571 @@
+/* ================================================================
+   ОБЩИЕ СТИЛИ
+   ================================================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #fff;
+  color: #1e1e1e;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 70px 0;
+}
+
+.section-alt-bg {
+  background: #f9fafb;
+}
+
+.text-center {
+  text-align: center;
+  margin-top: 36px;
+}
+
+/* ================================================================
+   ТИПОГРАФИКА
+   ================================================================ */
+.section-title {
+  font-size: 34px;
+  text-align: center;
+  color: #0b3b2f;
+  margin-bottom: 14px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 18px;
+}
+
+/* ================================================================
+   КНОПКИ
+   ================================================================ */
+.btn {
+  display: inline-block;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 16px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.2s;
+  cursor: pointer;
+  border: none;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-primary {
+  background: #f15a24;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(241, 90, 36, 0.25);
+}
+
+.btn-primary:hover {
+  background: #d94d1a;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  font-size: 18px;
+  margin-top: 24px;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: #1e1e1e;
+}
+
+.btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+}
+
+.btn-whatsapp:hover {
+  background: #1fb855;
+}
+
+/* ================================================================
+   STICKY MOBILE
+   ================================================================ */
+.sticky-mobile {
+  display: none;
+}
+
+/* ================================================================
+   1. HERO
+   ================================================================ */
+.hero {
+  background: linear-gradient(0deg, rgba(0,0,0,0.6), rgba(0,0,0,0.45)),
+              url('images/hero-bg.jpg') center/cover no-repeat;
+  color: #fff;
+  padding: 140px 0 110px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 44px;
+  margin-bottom: 22px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 19px;
+  margin-bottom: 34px;
+  opacity: 0.93;
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(6px);
+  padding: 10px 24px;
+  border-radius: 40px;
+  margin-bottom: 28px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.hero-sub-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* ================================================================
+   2. БОЛИ / РЕШЕНИЯ
+   ================================================================ */
+.pain-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.pain-box {
+  background: #fff5f5;
+  border-radius: 18px;
+  padding: 36px;
+  border-left: 5px solid #e53e3e;
+}
+
+.pain-box h3 {
+  color: #b91c1c;
+  margin-bottom: 18px;
+}
+
+.gain-box {
+  background: #f0fdf4;
+  border-radius: 18px;
+  padding: 36px;
+  border-left: 5px solid #16a34a;
+}
+
+.gain-box h3 {
+  color: #0b3b2f;
+  margin-bottom: 18px;
+}
+
+.list-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 16px;
+  align-items: flex-start;
+}
+
+.list-item span {
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ================================================================
+   3. ГАЛЕРЕЯ ДО/ПОСЛЕ + ТЕХНИКА
+   ================================================================ */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.gallery-item {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.07);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: 0.4s;
+  display: block;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-caption {
+  background: #fff;
+  padding: 14px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* ================================================================
+   4. КАЛЬКУЛЯТОР
+   ================================================================ */
+.calculator {
+  background: #f9fafb;
+  border-radius: 26px;
+  padding: 48px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+}
+
+.calc-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 24px 0;
+}
+
+.calc-btn {
+  padding: 14px 28px;
+  border: 2px solid #d1d5db;
+  background: #fff;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.calc-btn:hover {
+  border-color: #f15a24;
+}
+
+.calc-btn.active {
+  border-color: #f15a24;
+  background: #fff3ef;
+  color: #f15a24;
+  font-weight: 600;
+}
+
+.result-box {
+  margin: 24px auto;
+  font-weight: 700;
+  font-size: 22px;
+  background: #fff;
+  display: inline-block;
+  padding: 16px 36px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+}
+
+.promo-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #666;
+}
+
+/* ================================================================
+   5. ТАЙМЕР
+   ================================================================ */
+.timer-block {
+  background: linear-gradient(135deg, #0b3b2f, #0d4a3a);
+  color: #fff;
+  text-align: center;
+  padding: 56px 24px;
+  border-radius: 26px;
+  position: relative;
+  overflow: hidden;
+}
+
+.timer-block h2 {
+  color: #fff;
+}
+
+.timer-block p {
+  font-size: 18px;
+  margin-bottom: 22px;
+}
+
+.timer {
+  font-size: 52px;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 3px;
+}
+
+/* ================================================================
+   6. 5 ШАГОВ
+   ================================================================ */
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 34px;
+}
+
+.step-card {
+  flex: 1;
+  min-width: 170px;
+  max-width: 210px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+}
+
+.step-number {
+  display: inline-block;
+  width: 42px;
+  height: 42px;
+  background: #f15a24;
+  color: #fff;
+  border-radius: 50%;
+  line-height: 42px;
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ================================================================
+   7. ПОРТФОЛИО / КЕЙСЫ
+   ================================================================ */
+.portfolio-slider {
+  display: flex;
+  gap: 22px;
+  overflow-x: auto;
+  padding: 12px 4px 22px;
+  scroll-snap-type: x mandatory;
+}
+
+.portfolio-slider::-webkit-scrollbar {
+  height: 6px;
+}
+
+.portfolio-slider::-webkit-scrollbar-thumb {
+  background: #f15a24;
+  border-radius: 10px;
+}
+
+.portfolio-card {
+  min-width: 300px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.07);
+  scroll-snap-align: start;
+  transition: transform 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-5px);
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.portfolio-content {
+  padding: 22px;
+}
+
+.portfolio-content p {
+  color: #666;
+}
+
+.portfolio-price {
+  font-weight: 600;
+  color: #1e1e1e !important;
+}
+
+.portfolio-link {
+  color: #f15a24;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 8px;
+  display: inline-block;
+}
+
+/* ================================================================
+   8. ГАРАНТИИ
+   ================================================================ */
+.guarantees {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.guarantee-card {
+  max-width: 280px;
+  text-align: center;
+  padding: 30px 22px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.guarantee-icon {
+  font-size: 44px;
+  margin-bottom: 14px;
+}
+
+.guarantee-card p {
+  color: #666;
+  margin-top: 8px;
+}
+
+/* ================================================================
+   9. FOOTER
+   ================================================================ */
+.footer {
+  background: #0b3b2f;
+  color: #fff;
+  padding: 56px 0;
+  text-align: center;
+}
+
+.footer h2 {
+  margin-bottom: 16px;
+}
+
+.footer p {
+  font-size: 18px;
+  margin-bottom: 22px;
+}
+
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+  margin: 28px 0;
+}
+
+.footer-link {
+  color: #fff;
+  text-decoration: underline;
+  opacity: 0.75;
+}
+
+.footer-info {
+  margin-top: 28px;
+  font-size: 14px !important;
+  opacity: 0.7;
+}
+
+/* ================================================================
+   АДАПТИВ (мобильные устройства)
+   ================================================================ */
+@media (max-width: 768px) {
+  section {
+    padding: 48px 0;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .pain-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 100px 0 80px;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .timer {
+    font-size: 34px;
+  }
+
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step-card {
+    max-width: 100%;
+    min-width: 100%;
+  }
+
+  .portfolio-card {
+    min-width: 260px;
+  }
+
+  .sticky-mobile {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #f15a24;
+    color: #fff;
+    text-align: center;
+    padding: 14px;
+    font-weight: 600;
+    z-index: 999;
+    text-decoration: none;
+    box-shadow: 0 -4px 12px rgba(0,0,0,0.2);
+  }
+
+  .btn {
+    padding: 14px 24px;
+    font-size: 14px;
+  }
+}

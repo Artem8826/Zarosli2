@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>Расчистка участков в Сочи — под ключ без штрафов и грязи</title>
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Подключение CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== КНОПКА НА МОБИЛЬНЫХ ==================== -->
+  <a href="tel:+70000000000" class="sticky-mobile">📞 Запись на выезд сегодня</a>
+
+  <!-- ==================== 1. HERO (ГЛАВНЫЙ ЭКРАН) ==================== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">✔ Работаем в Сочи и горных районах</div>
+      <h1>Расчистим запущенный участок в Сочи за 5 дней<br>Без штрафов, грязи и вашего участия</h1>
+      <p>От корчевания пней до вывоза порубочных остатков. Работаем на склонах, в узких проездах и при любой зарослести.</p>
+      <a href="#calculator" class="btn btn-primary">Рассчитать цену за 15 минут</a>
+      <p class="hero-sub-text">или пришлите фото в <strong>WhatsApp</strong> — получите смету сразу</p>
+    </div>
+  </section>
+
+  <!-- ==================== 2. БОЛИ И РЕШЕНИЯ ==================== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Решаем проблемы, которые вас беспокоят</h2>
+      <p class="section-subtitle">Выбирайте надёжного подрядчика с гарантией результата</p>
+      <div class="pain-grid">
+        <div class="pain-box">
+          <h3>❌ Знакомая ситуация?</h3>
+          <div class="list-item"><span>✖</span> Наняли бригаду, а они пропали с деньгами</div>
+          <div class="list-item"><span>✖</span> Техника застряла на склоне и испортила газон</div>
+          <div class="list-item"><span>✖</span> Горы веток лежат неделями — не вывозят</div>
+          <div class="list-item"><span>✖</span> Штраф от МЧС за разведение огня</div>
+        </div>
+        <div class="gain-box">
+          <h3>✅ Как делаем мы</h3>
+          <div class="list-item"><span>✔</span> Фиксированная смета в договоре — цена не вырастет</div>
+          <div class="list-item"><span>✔</span> Гусеничная техника для крутых склонов</div>
+          <div class="list-item"><span>✔</span> Вывоз мусора ежедневно своим автопарком</div>
+          <div class="list-item"><span>✔</span> Мульчирование на месте (без огня!)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. РЕЗУЛЬТАТ ДО/ПОСЛЕ ==================== -->
+  <section class="section-alt-bg">
+    <div class="container">
+      <h2 class="section-title">Результат, который вы увидите</h2>
+      <p class="section-subtitle">На фото реальные объекты наших клиентов</p>
+      <div class="gallery">
+        <div class="gallery-item">
+          <!-- ЗАМЕНИТЕ: фото заросшего участка -->
+          <img src="images/before-overgrown.jpg" alt="Заросший участок до расчистки">
+          <div class="gallery-caption">До: сплошные заросли</div>
+        </div>
+        <div class="gallery-item">
+          <!-- ЗАМЕНИТЕ: фото чистого участка -->
+          <img src="images/after-clean.jpg" alt="Чистый участок после расчистки">
+          <div class="gallery-caption">После: ровная чистая земля</div>
+        </div>
+        <div class="gallery-item">
+          <!-- ЗАМЕНИТЕ: фото процесса работы -->
+          <img src="images/work-process.jpg" alt="Процесс расчистки участка">
+          <div class="gallery-caption">Работаем на любых склонах</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. КАЛЬКУЛЯТОР СТОИМОСТИ ==================== -->
+  <section id="calculator">
+    <div class="container">
+      <div class="calculator">
+        <h2 class="section-title">Рассчитайте стоимость расчистки за 2 минуты</h2>
+        <p class="section-subtitle">Выберите параметры участка и получите примерную цену</p>
+
+        <!-- Площадь -->
+        <div class="calc-options" id="areaGroup">
+          <button class="calc-btn active" data-area="5">До 5 соток</button>
+          <button class="calc-btn" data-area="10">6-15 соток</button>
+          <button class="calc-btn" data-area="20">Более 15 соток</button>
+        </div>
+
+        <!-- Тип зарослей -->
+        <div class="calc-options" id="typeGroup">
+          <button class="calc-btn active" data-type="light">Кустарник / трава</button>
+          <button class="calc-btn" data-type="medium">Густой молодой лес</button>
+          <button class="calc-btn" data-type="hard">Старые деревья + пни</button>
+        </div>
+
+        <div class="result-box" id="priceResult">от 35 000 до 70 000 ₽</div>
+        <br>
+        <a href="#" class="btn btn-primary">Точный расчет под ваш объект</a>
+        <p class="promo-text">Промокод <strong>SOCHI10</strong> — скидка 10% при заказе сегодня</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. АКЦИЯ С ТАЙМЕРОМ ==================== -->
+  <section>
+    <div class="container timer-block">
+      <h2>Готовим участки к сезону</h2>
+      <p>При заказе до <strong><span id="offerDate"></span></strong> — вывоз и погрузка мусора за наш счет. Экономия до 15 000 ₽.</p>
+      <div class="timer" id="countdown">00:00:00</div>
+      <a href="#" class="btn btn-outline">Зафиксировать скидку</a>
+    </div>
+  </section>
+
+  <!-- ==================== 6. 5 ШАГОВ К ЧИСТОМУ УЧАСТКУ ==================== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">5 шагов к чистому участку</h2>
+      <p class="section-subtitle">Прозрачный процесс от заявки до сдачи объекта</p>
+      <div class="steps">
+        <div class="step-card"><div class="step-number">1</div><strong>Заявка</strong><p>Фиксируем задачу и бюджет</p></div>
+        <div class="step-card"><div class="step-number">2</div><strong>Выезд инженера</strong><p>Бесплатный осмотр участка</p></div>
+        <div class="step-card"><div class="step-number">3</div><strong>Спецтехника</strong><p>Мульчер перемалывает всё в щепу</p></div>
+        <div class="step-card"><div class="step-number">4</div><strong>Вывоз</strong><p>Ежедневный вывоз остатков</p></div>
+        <div class="step-card"><div class="step-number">5</div><strong>Приемка</strong><p>Фотоотчет и чистая земля</p></div>
+      </div>
+      <div class="text-center">
+        <a href="#" class="btn btn-primary">Назначить выезд на завтра</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. ТЕХНИКА ==================== -->
+  <section class="section-alt-bg">
+    <div class="container">
+      <h2 class="section-title">Наша техника</h2>
+      <p class="section-subtitle">Собственный парк спецтехники для горной местности</p>
+      <div class="gallery">
+        <div class="gallery-item">
+          <!-- ЗАМЕНИТЕ: фото мульчера -->
+          <img src="images/mulcher-machine.jpg" alt="Гусеничный мульчер">
+          <div class="gallery-caption">Гусеничный мульчер для склонов</div>
+        </div>
+        <div class="gallery-item">
+          <!-- ЗАМЕНИТЕ: фото экскаватора -->
+          <img src="images/mini-excavator.jpg" alt="Мини-экскаватор">
+          <div class="gallery-caption">Мини-экскаватор для узких проездов</div>
+        </div>
+        <div class="gallery-item">
+          <!-- ЗАМЕНИТЕ: фото процесса -->
+          <img src="images/mulching-process.jpg" alt="Процесс мульчирования">
+          <div class="gallery-caption">Мульчирование на месте без огня</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. КЕЙСЫ ==================== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Реальные объекты в Сочи</h2>
+      <p class="section-subtitle">Кейсы с фото ДО и ПОСЛЕ</p>
+      <div class="portfolio-slider">
+        <div class="portfolio-card">
+          <!-- ЗАМЕНИТЕ: фото кейса -->
+          <img src="images/case-sochi-center.jpg" alt="Расчистка в Центральном районе Сочи">
+          <div class="portfolio-content">
+            <strong>📍 Центральный р-н, Сочи</strong>
+            <p>Убрали бамбук и 3 аварийных дуба</p>
+            <p class="portfolio-price">5 дней · 120 000 ₽</p>
+            <a href="#" class="portfolio-link">Хочу такой же результат →</a>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <!-- ЗАМЕНИТЕ: фото кейса -->
+          <img src="images/case-krasnaya-polyana.jpg" alt="Расчистка в Красной Поляне">
+          <div class="portfolio-content">
+            <strong>📍 Красная Поляна</strong>
+            <p>Склон 25°, мульчирование</p>
+            <p class="portfolio-price">6 дней · 150 000 ₽</p>
+            <a href="#" class="portfolio-link">Хочу такой же результат →</a>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <!-- ЗАМЕНИТЕ: фото кейса -->
+          <img src="images/case-kudepsta.jpg" alt="Расчистка участка в Кудепсте">
+          <div class="portfolio-content">
+            <strong>📍 Кудепста</strong>
+            <p>Заросли ежевики и корчевание пней</p>
+            <p class="portfolio-price">3 дня · 85 000 ₽</p>
+            <a href="#" class="portfolio-link">Хочу такой же результат →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. ГАРАНТИИ ==================== -->
+  <section class="section-alt-bg">
+    <div class="container">
+      <h2 class="section-title">Юридическая чистота и гарантии</h2>
+      <p class="section-subtitle">Работаем официально, с полной ответственностью</p>
+      <div class="guarantees">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">📄</div><strong>Договор</strong>
+          <p>Поэтапная оплата, без предоплаты за материал</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🛡️</div><strong>Страховка</strong>
+          <p>Повредим забор — отремонтируем за свой счет</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🌱</div><strong>Качество</strong>
+          <p>Пеньки выше 5 см после корчевки — переделываем</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 10. FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <h2>Вернем вашему участку ухоженный вид Средиземноморья</h2>
+      <p>Оставьте заявку сейчас и получите скидку 10%</p>
+      <div class="footer-actions">
+        <a href="tel:+79000000000" class="btn btn-primary">📞 Перезвоните мне</a>
+        <a href="https://wa.me/79000000000" class="btn btn-whatsapp">💬 Смета в WhatsApp</a>
+      </div>
+      <p class="footer-info">© 2025 Расчистка участков в Сочи · ИП Иванов И.И. · <a href="#" class="footer-link">Политика конфиденциальности</a></p>
+    </div>
+  </footer>
+
+  <!-- Подключение JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
